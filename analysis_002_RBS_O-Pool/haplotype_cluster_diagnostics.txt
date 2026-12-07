@@ -1,0 +1,7 @@
+full_length_reads	662
+recurrent_variable_kmers	6927
+pc1_variance_fraction	0.1527
+pc2_variance_fraction	0.0190
+center_separation	43.4492
+within_cluster_rms	5.9690
+separation_to_within_ratio	7.2791

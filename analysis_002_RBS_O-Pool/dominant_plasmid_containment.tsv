@@ -1,0 +1,7 @@
+metric	value
+reads_at_or_above_0.30	887
+reads_at_or_above_0.50	885
+reads_at_or_above_0.70	846
+reads_at_or_above_0.90	39
+off_target_reads	495
+off_target_components	395

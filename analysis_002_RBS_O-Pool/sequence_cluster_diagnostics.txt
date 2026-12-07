@@ -1,0 +1,8 @@
+all_reads	1382
+intact_peak_reads	770
+dominant_family_reads	739
+excluded_unrelated_reads	31
+initial_farthest_pair_similarity	0.7306
+final_medoid_similarity	0.9434
+median_assignment_margin	0.0357
+fraction_margin_ge_0.05	0.1543

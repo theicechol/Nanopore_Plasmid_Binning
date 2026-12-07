@@ -1,0 +1,3 @@
+cluster	reads	median_length	median_qscore	medoid_length	medoid_qscore	within_medoid_similarity
+1	716	2532	38.74	2274	42.68	0.8938
+2	23	2368	36.87	2518	41.99	0.8262

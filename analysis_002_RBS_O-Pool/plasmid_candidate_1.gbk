@@ -1,0 +1,68 @@
+LOCUS       plasmid_candidate_1     2540 bp    DNA     linear   SYN 01-SEP-2026
+DEFINITION  No-reference plasmid candidate 1; inferred from Nanopore read
+            clustering.
+ACCESSION   de_novo_plasmid_1
+VERSION     de_novo_plasmid_1
+KEYWORDS    .
+SOURCE      .
+  ORGANISM  .
+            .
+FEATURES             Location/Qualifiers
+     source          1..2540
+                     /organism="synthetic construct"
+                     /note="rank: 1"
+                     /note="cluster reads: 767"
+                     /note="median cluster length: 2526 bp"
+                     /note="median sequence k-mer support: 0.0000"
+                     /note="circular de Bruijn path: no; highest-quality
+                     representative retained"
+     misc_feature    1..2540
+                     /label="de novo plasmid candidate 1"
+                     /note="Sequence is unannotated and should be validated with
+                     an independent assembler/polisher before synthesis or
+                     publication."
+ORIGIN
+        1 gcaggcttat cgatacgtac tgctgcctaa tgcttatcgc gttatcgtcc cgccgatgac
+       61 ctcagagatg atgaacctgg tgaaaaactc cgccatcgcc tcgactatcg gtctggtgga
+      121 tatggcggcg caggcgggta aattgctcga ttactcagcc catgcctggg agtcgtttac
+      181 cgccattacg ctatgtgttg attaacgctt ttatcatgct ggtgatgacg ctggttgaac
+      241 gtaaagttcg cctgcctggc aacatggggg gcaaataatg tacgagtttg actggagttc
+      301 cattgtccct tccctgccat atctgctcga cgggctggtg atcaccctga aaatcaccgt
+      361 cacggcggta gtgattggta ttttgtgggg cacgatgctg gcggtgatgc gtttatccag
+      421 ctttgcgccc gtggcgtggt ttgccaaagc ctacgttaac gtattccgct cgattccttt
+      481 agttatggtt ttgctgtggt tttacctgat cgtgccgggt tttctgcaaa acgtgctggg
+      541 attatcgcca aaaaatgata tccgtttaat ttcggcgatg gtggcgtttt cgatgtttga
+      601 agcggcctac tattcagaga ttatccgtgc tggtattcaa agtatttctc gtggtcaatc
+      661 gagcgccgcg ctggcgttgg gaatgactca ctggcagtcg atgaaactga ttattctgcc
+      721 gcaggcgttc cgcgcgatgg tgccgctgct gctcactcag ggcatcgtac tgttccagga
+      781 tacctcactg gtgtatgtgt tatccctggc cgatttcttc cgtaccgcct caaccattgg
+      841 tgagcgtgat ggtacgcagg ttgagatgat cctgtttgcc ggatttgttt atttcgttat
+      901 tagtcttagc gcgtcgttgt tggtcagcta cttgaaaaga aggacagcat aatgattacc
+      961 ctgaaaaatg tttcaaaatg gtatggtcac tttcaggtgc tcaccgactg tctcaaccga
+     1021 agtgaaaaaa ggcgaagtgg tggtggtttg cggcccgtct ggttccggca aatcaacgct
+     1081 gattaaaacc gtcaacgagc agctcgaacc ggtgagcggt gaaatgcacg tcgatggtat
+     1141 cgtggttaac gacaagaaaa ccgatctggc aaagctgcgt tcccgcgtcg ggatggtatt
+     1201 ccagcatttc gagctgttcc ctcatctgtc gattatcgaa aacctgaccc tggcgcaggt
+     1261 gaaagtgctt aaacgcgata aagcgccggc tcgtgaaaaa gccctgaaac tgctggagcg
+     1321 tgtcgggctt tctgctcacg ccaataagtt tccggcgcag ctttccggcg gtcagcagca
+     1381 gcgtgtggca atcgctcgcg cgttgtgtat ggatcctatt gcgatgctgt ttgacgaacc
+     1441 gacatcggcg ctggatccgg agatgatcaa cgaagtactg gacgtgatgg tggaactggc
+     1501 gaacgaagga atgaccatga tggtggtgac ccacgaaatg ggctttgccc gtaaagtggc
+     1561 gaatcgggtg atctttatgg acgagggtaa aattgtcgaa gactcgccga aagacgcttt
+     1621 cttcgatgat ccgaaatcgg accgcgcaaa agacttcctc gcgaaaatcc tgcattaatc
+     1681 actctggcgc gcatacccaa ttgcgcgcca tctcacgctt tatcgtttcg cccctcgtat
+     1741 ctgttacatc ctggcgttac ccttgtcgca aagaagcaca caacaaggag caacaatggc
+     1801 actgccaatt ctgttagatt gcgacccagg tcatgacgac gctatcgcaa tagttctcgc
+     1861 cctcgcctca ccagagcttg atgtcaaagc aattacgtct tccgccggaa accagacacc
+     1921 agaaaaaacc ttacgcaatg ttctgcgtat gctgaccttg cttaatcgca ccgatattcc
+     1981 ggtagcaggc ggcgcggtaa aaccgttaat gcgtgagttg attatcgcgg acaatgtgca
+     2041 cggcgaaagc ggtctcgacg gcccggcatt accggaaccg acattcgcac cgcaaaactg
+     2101 tacggcggta gagctgatgg cgaaaacgct gcgtgaaagt gcggaacctg tcaccattgt
+     2161 gtctaccgga ccgcaaacta acgttgcctt gctgctcaat agccatccgg aactgcatag
+     2221 caaaattgcc cgtatcgtga ttatgggtgg cgctatgggg ctgggtaact ggacgcctgc
+     2281 ggctgaattt aatatttacg ttgacccgga agcggcagaa attgtcttcc agtcagggat
+     2341 cccggtggtg atggccggtc tggatgttac tcataaagca caaatccacg ttgaagacac
+     2401 cgagcgtttc cgcgcgattg gtaaccctgt ttcaaccatt gttgccgaac tgctggattt
+     2461 cttcctcgaa tatcataaag acgaaaaatg gggctttgtc ggcgcaccac tgcatgaccc
+     2521 atgcaccatc gcctggctgt
+//
