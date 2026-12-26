@@ -2,3 +2,25 @@ input/*
 !input/.gitkeep
 output/*
 !output/.gitkeep
+
+# Raw sequencing reads (large generated/input data)
+*.fastq
+*.fastq.gz
+*.fq
+*.fq.gz
+
+# Compressed archives
+*.zip
+
+# Local analysis outputs
+/consensus_results/
+/reanalysis_results/
+/unmapped_audit/
+/tmp/
+*.ab1
+
+# Python and OS caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.DS_Store

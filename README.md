@@ -94,7 +94,7 @@ means the sequence family is well supported but circular closure was not proven;
 must not be relabeled circular without an independent assembly or junction-spanning
 evidence.
 
-Example QC-only run:
+### Reference-guided QC without assembly
 
 ```bash
 python nanopore_plasmid_bin_assemble_polish.py \
@@ -131,7 +131,44 @@ Bin width is 200 bp.
 Binning cutoff is 3 std above the mean read length.  
 Low-coverage bins may not provide enough reads for Canu assembly.
 
+## Standalone read utilities
 
+### Audit reads against a known plasmid
+
+```bash
+python extract_unmapped_plasmid_reads.py \
+  -i reads.fastq.gz -r known_plasmid.gbk -o unmapped_audit
+```
+
+The audit accepts FASTA or GenBank references and writes `mapped.fastq`,
+`unmapped.fastq`, `mapping_audit.tsv`, and `summary.tsv`. By default, a mapped
+read must share at least 50 distinct 15-mers with the reference and match at
+least 20% of its own distinct 15-mers. Both strands count. The unmapped file
+includes reads with insufficient evidence, including very short reads.
+
+### Filter and inspect reads
+
+Each utility accepts plain or gzip-compressed FASTQ input. Use `--help` to see
+the arguments for each command.
+
+| Script | Purpose | Output |
+| --- | --- | --- |
+| `filter_host_reads.py` | Filter by the fraction of distinct read k-mers shared with a host FASTA | Retained reads in FASTQ format |
+| `assemble_solid_path.py` | Follow a supported path through a de Bruijn graph | Candidate FASTA and a count of ambiguous branches |
+| `polish_shared_target.py` | Polish a linear seed read using base and deletion votes | Consensus FASTA, per-base coverage and a table of supporting reads |
+
+The path assembler reports a circular candidate when the path returns to its
+starting k-mer. Check ambiguous branches before interpreting the result. The
+linear polisher retains uncovered seed bases and reports their depth as zero.
+It does not add insertions.
+
+## Tests
+
+Run the synthetic tests from the repository root with the environment active.
+
+```bash
+python -m unittest discover -s tests -v
+```
 
 ## Docker instructions
 Make sure "Use Virtualization framework" is enabled in Docker Settings > General
